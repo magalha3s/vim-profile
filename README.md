@@ -1,7 +1,6 @@
 # Vim Config for C and LaTeX
 
 ![Vim](https://img.shields.io/badge/Vim-8.0+-019733?logo=vim&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
 A lightweight, distraction-free Vim configuration tailored for **C programming** and fast **LaTeX math typesetting** with custom UltiSnips. Designed to keep startup times fast while providing essential IDE-like ergonomics out of the box.
 
